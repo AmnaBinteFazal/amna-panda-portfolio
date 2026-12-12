@@ -1,0 +1,81 @@
+
+:root {
+  --panda-black: #1b1f23;
+  --panda-white: #f7faf8;
+  --bamboo-green: #2d6a4f;
+  --bamboo-light: #d8f3dc;
+  --bamboo-accent: #52b788;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--panda-white);
+  color: var(--panda-black);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.panda-nav {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 2px solid var(--bamboo-light);
+}
+
+.text-bamboo {
+  color: var(--bamboo-green);
+}
+
+.bamboo-pill {
+  background-color: var(--bamboo-light);
+  color: var(--bamboo-green);
+  font-weight: 600;
+}
+
+.btn-panda {
+  background-color: var(--panda-black);
+  color: #ffffff;
+  border: 2px solid var(--panda-black);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-panda:hover {
+  background-color: var(--bamboo-green);
+  border-color: var(--bamboo-green);
+  color: #ffffff;
+}
+
+.hero-section {
+  background: radial-gradient(circle at top right, #e9f5ee, var(--panda-white) 65%);
+}
+
+.panda-avatar-card {
+  background: #ffffff;
+  border: 2px solid var(--panda-black);
+  border-radius: 24px;
+  padding: 1.5rem;
+  max-width: 290px;
+  box-shadow: 8px 8px 0px var(--bamboo-accent);
+}
+
+.section-title {
+  font-weight: 800;
+  margin-bottom: 1.75rem;
+  padding-left: 0.75rem;
+  border-left: 5px solid var(--bamboo-accent);
+}
+
+.panda-card {
+  background: #ffffff;
+  border: 1.5px solid #dce6e0;
+  border-radius: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.panda-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--panda-black);
+  box-shadow: 0 10px 24px rgba(27, 31, 35, 0.08);
+}
